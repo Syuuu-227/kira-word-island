@@ -1,1 +1,13 @@
-{"name":"Kira词岛","short_name":"Kira词岛","start_url":"./","display":"standalone","background_color":"#fbf8f2","theme_color":"#fbf7f0","lang":"zh-CN","description":"温柔、轻松的日语单词记忆小岛"}
+{
+  "name": "Kira词岛 · 日语单词记忆",
+  "short_name": "Kira词岛",
+  "description": "温柔、轻松的日语单词记忆小岛",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf8f2",
+  "theme_color": "#fbf7f0",
+  "icons": [
+    {"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
