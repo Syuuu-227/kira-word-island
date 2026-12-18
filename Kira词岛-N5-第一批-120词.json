@@ -1,0 +1,3002 @@
+[
+  {
+    "id": "kira-n5-b1-001",
+    "word": "会う",
+    "reading": "あう",
+    "meaning": "见面；会面",
+    "pos": "动词",
+    "level": "N5",
+    "romaji": "au",
+    "english": "",
+    "examples": [
+      {
+        "jp": "駅で友だちに会いました。",
+        "zh": "在车站见到了朋友。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-002",
+    "word": "青",
+    "reading": "あお",
+    "meaning": "蓝色",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "ao",
+    "english": "",
+    "examples": [
+      {
+        "jp": "空は青いです。",
+        "zh": "天空是蓝色的。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-003",
+    "word": "青い",
+    "reading": "あおい",
+    "meaning": "蓝色的",
+    "pos": "い形容词",
+    "level": "N5",
+    "romaji": "aoi",
+    "english": "",
+    "examples": [
+      {
+        "jp": "青いシャツを買いました。",
+        "zh": "我买了一件蓝色衬衫。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-004",
+    "word": "赤",
+    "reading": "あか",
+    "meaning": "红色",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "aka",
+    "english": "",
+    "examples": [
+      {
+        "jp": "赤が好きです。",
+        "zh": "我喜欢红色。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-005",
+    "word": "赤い",
+    "reading": "あかい",
+    "meaning": "红色的",
+    "pos": "い形容词",
+    "level": "N5",
+    "romaji": "akai",
+    "english": "",
+    "examples": [
+      {
+        "jp": "赤い花が咲いています。",
+        "zh": "红色的花开着。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-006",
+    "word": "明るい",
+    "reading": "あかるい",
+    "meaning": "明亮的；开朗的",
+    "pos": "い形容词",
+    "level": "N5",
+    "romaji": "akarui",
+    "english": "",
+    "examples": [
+      {
+        "jp": "この部屋は明るいです。",
+        "zh": "这个房间很明亮。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-007",
+    "word": "秋",
+    "reading": "あき",
+    "meaning": "秋天",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "aki",
+    "english": "",
+    "examples": [
+      {
+        "jp": "秋は涼しいです。",
+        "zh": "秋天很凉爽。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-008",
+    "word": "開く",
+    "reading": "あく",
+    "meaning": "开；打开（自动词）",
+    "pos": "动词",
+    "level": "N5",
+    "romaji": "aku",
+    "english": "",
+    "examples": [
+      {
+        "jp": "店は九時に開きます。",
+        "zh": "店九点开门。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-009",
+    "word": "開ける",
+    "reading": "あける",
+    "meaning": "打开（他动词）",
+    "pos": "动词",
+    "level": "N5",
+    "romaji": "akeru",
+    "english": "",
+    "examples": [
+      {
+        "jp": "窓を開けてください。",
+        "zh": "请打开窗户。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-010",
+    "word": "上げる",
+    "reading": "あげる",
+    "meaning": "给；举起",
+    "pos": "动词",
+    "level": "N5",
+    "romaji": "ageru",
+    "english": "",
+    "examples": [
+      {
+        "jp": "妹に本をあげました。",
+        "zh": "我把书送给了妹妹。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-011",
+    "word": "朝",
+    "reading": "あさ",
+    "meaning": "早晨",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "asa",
+    "english": "",
+    "examples": [
+      {
+        "jp": "毎朝六時に起きます。",
+        "zh": "我每天早上六点起床。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-012",
+    "word": "朝ご飯",
+    "reading": "あさごはん",
+    "meaning": "早饭",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "asagohan",
+    "english": "",
+    "examples": [
+      {
+        "jp": "朝ご飯を食べましたか。",
+        "zh": "你吃早饭了吗？"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-013",
+    "word": "あさって",
+    "reading": "あさって",
+    "meaning": "后天",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "asatte",
+    "english": "",
+    "examples": [
+      {
+        "jp": "あさって友だちが来ます。",
+        "zh": "后天朋友会来。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-014",
+    "word": "足",
+    "reading": "あし",
+    "meaning": "脚；腿",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "ashi",
+    "english": "",
+    "examples": [
+      {
+        "jp": "足が少し痛いです。",
+        "zh": "脚有点疼。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-015",
+    "word": "明日",
+    "reading": "あした",
+    "meaning": "明天",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "ashita",
+    "english": "",
+    "examples": [
+      {
+        "jp": "明日は休みです。",
+        "zh": "明天休息。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-016",
+    "word": "遊ぶ",
+    "reading": "あそぶ",
+    "meaning": "玩；游玩",
+    "pos": "动词",
+    "level": "N5",
+    "romaji": "asobu",
+    "english": "",
+    "examples": [
+      {
+        "jp": "公園で子どもと遊びます。",
+        "zh": "在公园和孩子们玩。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-017",
+    "word": "暖かい",
+    "reading": "あたたかい",
+    "meaning": "暖和的（气温、气氛）",
+    "pos": "い形容词",
+    "level": "N5",
+    "romaji": "atatakai",
+    "english": "",
+    "examples": [
+      {
+        "jp": "今日は暖かいですね。",
+        "zh": "今天真暖和啊。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-018",
+    "word": "頭",
+    "reading": "あたま",
+    "meaning": "头；脑袋",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "atama",
+    "english": "",
+    "examples": [
+      {
+        "jp": "頭が痛いので、早く寝ます。",
+        "zh": "因为头疼，所以早点睡。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-019",
+    "word": "新しい",
+    "reading": "あたらしい",
+    "meaning": "新的",
+    "pos": "い形容词",
+    "level": "N5",
+    "romaji": "atarashii",
+    "english": "",
+    "examples": [
+      {
+        "jp": "新しい靴を買いました。",
+        "zh": "我买了双新鞋。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-020",
+    "word": "暑い",
+    "reading": "あつい",
+    "meaning": "热的（天气）",
+    "pos": "い形容词",
+    "level": "N5",
+    "romaji": "atsui",
+    "english": "",
+    "examples": [
+      {
+        "jp": "今日はとても暑いです。",
+        "zh": "今天非常热。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-021",
+    "word": "熱い",
+    "reading": "あつい",
+    "meaning": "烫的；热的（物体）",
+    "pos": "い形容词",
+    "level": "N5",
+    "romaji": "atsui",
+    "english": "",
+    "examples": [
+      {
+        "jp": "お茶が熱いので、気をつけてください。",
+        "zh": "茶很烫，请小心。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-022",
+    "word": "厚い",
+    "reading": "あつい",
+    "meaning": "厚的",
+    "pos": "い形容词",
+    "level": "N5",
+    "romaji": "atsui",
+    "english": "",
+    "examples": [
+      {
+        "jp": "この本は厚いです。",
+        "zh": "这本书很厚。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-023",
+    "word": "後",
+    "reading": "あと",
+    "meaning": "之后；后面",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "ato",
+    "english": "",
+    "examples": [
+      {
+        "jp": "仕事の後で買い物をします。",
+        "zh": "工作之后去购物。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-024",
+    "word": "あなた",
+    "reading": "あなた",
+    "meaning": "你",
+    "pos": "代词",
+    "level": "N5",
+    "romaji": "anata",
+    "english": "",
+    "examples": [
+      {
+        "jp": "あなたの名前は何ですか。",
+        "zh": "你的名字是什么？"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-025",
+    "word": "兄",
+    "reading": "あに",
+    "meaning": "哥哥（自己的）",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "ani",
+    "english": "",
+    "examples": [
+      {
+        "jp": "兄は東京に住んでいます。",
+        "zh": "哥哥住在东京。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-026",
+    "word": "姉",
+    "reading": "あね",
+    "meaning": "姐姐（自己的）",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "ane",
+    "english": "",
+    "examples": [
+      {
+        "jp": "姉は先生です。",
+        "zh": "姐姐是老师。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-027",
+    "word": "アパート",
+    "reading": "アパート",
+    "meaning": "公寓",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "apaato",
+    "english": "",
+    "examples": [
+      {
+        "jp": "駅の近くにアパートがあります。",
+        "zh": "车站附近有公寓。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-028",
+    "word": "浴びる",
+    "reading": "あびる",
+    "meaning": "淋；洗（澡）",
+    "pos": "动词",
+    "level": "N5",
+    "romaji": "abiru",
+    "english": "",
+    "examples": [
+      {
+        "jp": "毎朝シャワーを浴びます。",
+        "zh": "我每天早上淋浴。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-029",
+    "word": "危ない",
+    "reading": "あぶない",
+    "meaning": "危险的",
+    "pos": "い形容词",
+    "level": "N5",
+    "romaji": "abunai",
+    "english": "",
+    "examples": [
+      {
+        "jp": "ここは車が多くて危ないです。",
+        "zh": "这里车很多，很危险。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-030",
+    "word": "甘い",
+    "reading": "あまい",
+    "meaning": "甜的",
+    "pos": "い形容词",
+    "level": "N5",
+    "romaji": "amai",
+    "english": "",
+    "examples": [
+      {
+        "jp": "このケーキは甘いです。",
+        "zh": "这个蛋糕很甜。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-031",
+    "word": "あまり",
+    "reading": "あまり",
+    "meaning": "不太；不怎么（常与否定搭配）",
+    "pos": "副词",
+    "level": "N5",
+    "romaji": "amari",
+    "english": "",
+    "examples": [
+      {
+        "jp": "私はコーヒーをあまり飲みません。",
+        "zh": "我不怎么喝咖啡。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-032",
+    "word": "雨",
+    "reading": "あめ",
+    "meaning": "雨",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "ame",
+    "english": "",
+    "examples": [
+      {
+        "jp": "雨が降っています。",
+        "zh": "正在下雨。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-033",
+    "word": "飴",
+    "reading": "あめ",
+    "meaning": "糖果",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "ame",
+    "english": "",
+    "examples": [
+      {
+        "jp": "子どもに飴を一つあげました。",
+        "zh": "给了孩子一颗糖。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-034",
+    "word": "洗う",
+    "reading": "あらう",
+    "meaning": "洗",
+    "pos": "动词",
+    "level": "N5",
+    "romaji": "arau",
+    "english": "",
+    "examples": [
+      {
+        "jp": "食事の前に手を洗います。",
+        "zh": "吃饭前洗手。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-035",
+    "word": "ある",
+    "reading": "ある",
+    "meaning": "有；在（无生命物）",
+    "pos": "动词",
+    "level": "N5",
+    "romaji": "aru",
+    "english": "",
+    "examples": [
+      {
+        "jp": "机の上に本があります。",
+        "zh": "桌子上有一本书。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-036",
+    "word": "歩く",
+    "reading": "あるく",
+    "meaning": "走路；步行",
+    "pos": "动词",
+    "level": "N5",
+    "romaji": "aruku",
+    "english": "",
+    "examples": [
+      {
+        "jp": "駅まで歩きます。",
+        "zh": "走路去车站。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-037",
+    "word": "あれ",
+    "reading": "あれ",
+    "meaning": "那个（远处）",
+    "pos": "代词",
+    "level": "N5",
+    "romaji": "are",
+    "english": "",
+    "examples": [
+      {
+        "jp": "あれは私の傘です。",
+        "zh": "那是我的伞。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-038",
+    "word": "いい",
+    "reading": "いい",
+    "meaning": "好；不错",
+    "pos": "い形容词",
+    "level": "N5",
+    "romaji": "ii",
+    "english": "",
+    "examples": [
+      {
+        "jp": "この店はとてもいいです。",
+        "zh": "这家店很好。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-039",
+    "word": "言う",
+    "reading": "いう",
+    "meaning": "说",
+    "pos": "动词",
+    "level": "N5",
+    "romaji": "iu",
+    "english": "",
+    "examples": [
+      {
+        "jp": "名前を言ってください。",
+        "zh": "请说一下名字。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-040",
+    "word": "家",
+    "reading": "いえ",
+    "meaning": "家；房子",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "ie",
+    "english": "",
+    "examples": [
+      {
+        "jp": "私の家は駅から近いです。",
+        "zh": "我家离车站很近。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-041",
+    "word": "いかが",
+    "reading": "いかが",
+    "meaning": "怎么样（礼貌说法）",
+    "pos": "副词",
+    "level": "N5",
+    "romaji": "ikaga",
+    "english": "",
+    "examples": [
+      {
+        "jp": "コーヒーはいかがですか。",
+        "zh": "来杯咖啡怎么样？"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-042",
+    "word": "行く",
+    "reading": "いく",
+    "meaning": "去",
+    "pos": "动词",
+    "level": "N5",
+    "romaji": "iku",
+    "english": "",
+    "examples": [
+      {
+        "jp": "日曜日に図書館へ行きます。",
+        "zh": "星期天去图书馆。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-043",
+    "word": "いくつ",
+    "reading": "いくつ",
+    "meaning": "几个；几岁",
+    "pos": "疑问词",
+    "level": "N5",
+    "romaji": "ikutsu",
+    "english": "",
+    "examples": [
+      {
+        "jp": "りんごはいくつありますか。",
+        "zh": "有几个苹果？"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-044",
+    "word": "いくら",
+    "reading": "いくら",
+    "meaning": "多少钱；多少",
+    "pos": "疑问词",
+    "level": "N5",
+    "romaji": "ikura",
+    "english": "",
+    "examples": [
+      {
+        "jp": "このかばんはいくらですか。",
+        "zh": "这个包多少钱？"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-045",
+    "word": "池",
+    "reading": "いけ",
+    "meaning": "池塘",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "ike",
+    "english": "",
+    "examples": [
+      {
+        "jp": "池に魚がいます。",
+        "zh": "池塘里有鱼。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-046",
+    "word": "医者",
+    "reading": "いしゃ",
+    "meaning": "医生",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "isha",
+    "english": "",
+    "examples": [
+      {
+        "jp": "父は医者です。",
+        "zh": "父亲是医生。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-047",
+    "word": "椅子",
+    "reading": "いす",
+    "meaning": "椅子",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "isu",
+    "english": "",
+    "examples": [
+      {
+        "jp": "椅子に座ってください。",
+        "zh": "请坐在椅子上。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-048",
+    "word": "忙しい",
+    "reading": "いそがしい",
+    "meaning": "忙的",
+    "pos": "い形容词",
+    "level": "N5",
+    "romaji": "isogashii",
+    "english": "",
+    "examples": [
+      {
+        "jp": "今日は仕事が忙しいです。",
+        "zh": "今天工作很忙。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-049",
+    "word": "痛い",
+    "reading": "いたい",
+    "meaning": "疼的；痛的",
+    "pos": "い形容词",
+    "level": "N5",
+    "romaji": "itai",
+    "english": "",
+    "examples": [
+      {
+        "jp": "歯が痛いです。",
+        "zh": "牙疼。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-050",
+    "word": "一",
+    "reading": "いち",
+    "meaning": "一",
+    "pos": "数词",
+    "level": "N5",
+    "romaji": "ichi",
+    "english": "",
+    "examples": [
+      {
+        "jp": "りんごを一つください。",
+        "zh": "请给我一个苹果。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-051",
+    "word": "一日",
+    "reading": "いちにち",
+    "meaning": "一天",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "ichinichi",
+    "english": "",
+    "examples": [
+      {
+        "jp": "一日家で勉強しました。",
+        "zh": "我在家学习了一整天。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-052",
+    "word": "一番",
+    "reading": "いちばん",
+    "meaning": "第一；最；最喜欢",
+    "pos": "副词/名词",
+    "level": "N5",
+    "romaji": "ichiban",
+    "english": "",
+    "examples": [
+      {
+        "jp": "果物の中で、りんごが一番好きです。",
+        "zh": "水果当中，我最喜欢苹果。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-053",
+    "word": "いつ",
+    "reading": "いつ",
+    "meaning": "什么时候",
+    "pos": "疑问词",
+    "level": "N5",
+    "romaji": "itsu",
+    "english": "",
+    "examples": [
+      {
+        "jp": "いつ日本へ行きますか。",
+        "zh": "你什么时候去日本？"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-054",
+    "word": "一緒",
+    "reading": "いっしょ",
+    "meaning": "一起",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "issho",
+    "english": "",
+    "examples": [
+      {
+        "jp": "友だちと一緒に帰ります。",
+        "zh": "和朋友一起回去。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-055",
+    "word": "五日",
+    "reading": "いつか",
+    "meaning": "五号；五天",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "itsuka",
+    "english": "",
+    "examples": [
+      {
+        "jp": "五日に東京へ行きます。",
+        "zh": "五号去东京。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-056",
+    "word": "いつも",
+    "reading": "いつも",
+    "meaning": "总是；平时",
+    "pos": "副词",
+    "level": "N5",
+    "romaji": "itsumo",
+    "english": "",
+    "examples": [
+      {
+        "jp": "母はいつも早く起きます。",
+        "zh": "妈妈总是起得很早。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-057",
+    "word": "犬",
+    "reading": "いぬ",
+    "meaning": "狗",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "inu",
+    "english": "",
+    "examples": [
+      {
+        "jp": "犬が庭で遊んでいます。",
+        "zh": "狗在院子里玩。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-058",
+    "word": "今",
+    "reading": "いま",
+    "meaning": "现在",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "ima",
+    "english": "",
+    "examples": [
+      {
+        "jp": "今、何時ですか。",
+        "zh": "现在几点？"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-059",
+    "word": "意味",
+    "reading": "いみ",
+    "meaning": "意思；意义",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "imi",
+    "english": "",
+    "examples": [
+      {
+        "jp": "この言葉の意味を教えてください。",
+        "zh": "请告诉我这个词的意思。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-060",
+    "word": "妹",
+    "reading": "いもうと",
+    "meaning": "妹妹（自己的）",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "imouto",
+    "english": "",
+    "examples": [
+      {
+        "jp": "妹は学生です。",
+        "zh": "妹妹是学生。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-061",
+    "word": "嫌",
+    "reading": "いや",
+    "meaning": "讨厌；不愿意",
+    "pos": "な形容词",
+    "level": "N5",
+    "romaji": "iya",
+    "english": "",
+    "examples": [
+      {
+        "jp": "雨の日は嫌です。",
+        "zh": "我不喜欢下雨天。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-062",
+    "word": "入口",
+    "reading": "いりぐち",
+    "meaning": "入口",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "iriguchi",
+    "english": "",
+    "examples": [
+      {
+        "jp": "入口はあちらです。",
+        "zh": "入口在那边。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-063",
+    "word": "色",
+    "reading": "いろ",
+    "meaning": "颜色",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "iro",
+    "english": "",
+    "examples": [
+      {
+        "jp": "好きな色は何ですか。",
+        "zh": "你喜欢什么颜色？"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-064",
+    "word": "いろいろ",
+    "reading": "いろいろ",
+    "meaning": "各种各样",
+    "pos": "な形容词/副词",
+    "level": "N5",
+    "romaji": "iroiro",
+    "english": "",
+    "examples": [
+      {
+        "jp": "店にいろいろなパンがあります。",
+        "zh": "店里有各种各样的面包。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-065",
+    "word": "上",
+    "reading": "うえ",
+    "meaning": "上面",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "ue",
+    "english": "",
+    "examples": [
+      {
+        "jp": "本は机の上にあります。",
+        "zh": "书在桌子上。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-066",
+    "word": "後ろ",
+    "reading": "うしろ",
+    "meaning": "后面",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "ushiro",
+    "english": "",
+    "examples": [
+      {
+        "jp": "学校の後ろに公園があります。",
+        "zh": "学校后面有公园。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-067",
+    "word": "薄い",
+    "reading": "うすい",
+    "meaning": "薄的；淡的",
+    "pos": "い形容词",
+    "level": "N5",
+    "romaji": "usui",
+    "english": "",
+    "examples": [
+      {
+        "jp": "このコーヒーは少し薄いです。",
+        "zh": "这杯咖啡有点淡。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-068",
+    "word": "歌",
+    "reading": "うた",
+    "meaning": "歌",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "uta",
+    "english": "",
+    "examples": [
+      {
+        "jp": "この歌を知っていますか。",
+        "zh": "你知道这首歌吗？"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-069",
+    "word": "歌う",
+    "reading": "うたう",
+    "meaning": "唱歌",
+    "pos": "动词",
+    "level": "N5",
+    "romaji": "utau",
+    "english": "",
+    "examples": [
+      {
+        "jp": "妹はよく歌を歌います。",
+        "zh": "妹妹经常唱歌。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-070",
+    "word": "生まれる",
+    "reading": "うまれる",
+    "meaning": "出生；诞生",
+    "pos": "动词",
+    "level": "N5",
+    "romaji": "umareru",
+    "english": "",
+    "examples": [
+      {
+        "jp": "私は北京で生まれました。",
+        "zh": "我出生在北京。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-071",
+    "word": "海",
+    "reading": "うみ",
+    "meaning": "海",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "umi",
+    "english": "",
+    "examples": [
+      {
+        "jp": "夏に海へ行きます。",
+        "zh": "夏天去海边。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-072",
+    "word": "売る",
+    "reading": "うる",
+    "meaning": "卖",
+    "pos": "动词",
+    "level": "N5",
+    "romaji": "uru",
+    "english": "",
+    "examples": [
+      {
+        "jp": "この店は野菜を売っています。",
+        "zh": "这家店卖蔬菜。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-073",
+    "word": "うるさい",
+    "reading": "うるさい",
+    "meaning": "吵闹的；烦人的",
+    "pos": "い形容词",
+    "level": "N5",
+    "romaji": "urusai",
+    "english": "",
+    "examples": [
+      {
+        "jp": "外がうるさくて、眠れません。",
+        "zh": "外面很吵，睡不着。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-074",
+    "word": "上着",
+    "reading": "うわぎ",
+    "meaning": "外套；上衣",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "uwagi",
+    "english": "",
+    "examples": [
+      {
+        "jp": "寒いので、上着を着ます。",
+        "zh": "因为冷，所以穿上外套。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-075",
+    "word": "絵",
+    "reading": "え",
+    "meaning": "画；图画",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "e",
+    "english": "",
+    "examples": [
+      {
+        "jp": "子どもが絵を描いています。",
+        "zh": "孩子正在画画。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-076",
+    "word": "映画",
+    "reading": "えいが",
+    "meaning": "电影",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "eiga",
+    "english": "",
+    "examples": [
+      {
+        "jp": "週末に映画を見ます。",
+        "zh": "周末看电影。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-077",
+    "word": "映画館",
+    "reading": "えいがかん",
+    "meaning": "电影院",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "eigakan",
+    "english": "",
+    "examples": [
+      {
+        "jp": "駅の前に映画館があります。",
+        "zh": "车站前面有电影院。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-078",
+    "word": "英語",
+    "reading": "えいご",
+    "meaning": "英语",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "eigo",
+    "english": "",
+    "examples": [
+      {
+        "jp": "毎日英語を勉強しています。",
+        "zh": "我每天学习英语。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-079",
+    "word": "ええ",
+    "reading": "ええ",
+    "meaning": "是；嗯（口语）",
+    "pos": "感叹词",
+    "level": "N5",
+    "romaji": "ee",
+    "english": "",
+    "examples": [
+      {
+        "jp": "ええ、そうです。",
+        "zh": "嗯，是的。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-080",
+    "word": "駅",
+    "reading": "えき",
+    "meaning": "车站",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "eki",
+    "english": "",
+    "examples": [
+      {
+        "jp": "駅で友だちを待っています。",
+        "zh": "我在车站等朋友。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-081",
+    "word": "エレベーター",
+    "reading": "エレベーター",
+    "meaning": "电梯",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "erebeetaa",
+    "english": "",
+    "examples": [
+      {
+        "jp": "エレベーターで三階へ行きます。",
+        "zh": "乘电梯去三楼。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-082",
+    "word": "鉛筆",
+    "reading": "えんぴつ",
+    "meaning": "铅笔",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "enpitsu",
+    "english": "",
+    "examples": [
+      {
+        "jp": "鉛筆で名前を書きます。",
+        "zh": "用铅笔写名字。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-083",
+    "word": "おいしい",
+    "reading": "おいしい",
+    "meaning": "好吃的",
+    "pos": "い形容词",
+    "level": "N5",
+    "romaji": "oishii",
+    "english": "",
+    "examples": [
+      {
+        "jp": "このパンはおいしいです。",
+        "zh": "这个面包很好吃。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-084",
+    "word": "多い",
+    "reading": "おおい",
+    "meaning": "多的",
+    "pos": "い形容词",
+    "level": "N5",
+    "romaji": "ooi",
+    "english": "",
+    "examples": [
+      {
+        "jp": "今日は人が多いです。",
+        "zh": "今天人很多。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-085",
+    "word": "大きい",
+    "reading": "おおきい",
+    "meaning": "大的",
+    "pos": "い形容词",
+    "level": "N5",
+    "romaji": "ookii",
+    "english": "",
+    "examples": [
+      {
+        "jp": "大きい犬がいます。",
+        "zh": "有一只大狗。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-086",
+    "word": "大きな",
+    "reading": "おおきな",
+    "meaning": "大的",
+    "pos": "连体词",
+    "level": "N5",
+    "romaji": "ookina",
+    "english": "",
+    "examples": [
+      {
+        "jp": "大きな木の下で休みました。",
+        "zh": "在一棵大树下休息了。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-087",
+    "word": "大勢",
+    "reading": "おおぜい",
+    "meaning": "许多人",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "oozei",
+    "english": "",
+    "examples": [
+      {
+        "jp": "公園に大勢の人がいます。",
+        "zh": "公园里有很多人。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-088",
+    "word": "お母さん",
+    "reading": "おかあさん",
+    "meaning": "妈妈；母亲（称呼/他人的）",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "okaasan",
+    "english": "",
+    "examples": [
+      {
+        "jp": "お母さんは今、家にいます。",
+        "zh": "妈妈现在在家。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-089",
+    "word": "お菓子",
+    "reading": "おかし",
+    "meaning": "点心；零食",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "okashi",
+    "english": "",
+    "examples": [
+      {
+        "jp": "お菓子を少し食べました。",
+        "zh": "吃了一点点心。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-090",
+    "word": "お金",
+    "reading": "おかね",
+    "meaning": "钱",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "okane",
+    "english": "",
+    "examples": [
+      {
+        "jp": "今日はお金を持っていません。",
+        "zh": "我今天没带钱。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-091",
+    "word": "起きる",
+    "reading": "おきる",
+    "meaning": "起床；发生",
+    "pos": "动词",
+    "level": "N5",
+    "romaji": "okiru",
+    "english": "",
+    "examples": [
+      {
+        "jp": "毎朝七時に起きます。",
+        "zh": "我每天早上七点起床。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-092",
+    "word": "置く",
+    "reading": "おく",
+    "meaning": "放置；摆放",
+    "pos": "动词",
+    "level": "N5",
+    "romaji": "oku",
+    "english": "",
+    "examples": [
+      {
+        "jp": "かばんをここに置いてください。",
+        "zh": "请把包放在这里。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-093",
+    "word": "奥さん",
+    "reading": "おくさん",
+    "meaning": "夫人；妻子（他人的）",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "okusan",
+    "english": "",
+    "examples": [
+      {
+        "jp": "田中さんの奥さんは先生です。",
+        "zh": "田中先生的妻子是老师。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-094",
+    "word": "お酒",
+    "reading": "おさけ",
+    "meaning": "酒",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "osake",
+    "english": "",
+    "examples": [
+      {
+        "jp": "父はお酒を飲みません。",
+        "zh": "父亲不喝酒。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-095",
+    "word": "お皿",
+    "reading": "おさら",
+    "meaning": "盘子",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "osara",
+    "english": "",
+    "examples": [
+      {
+        "jp": "お皿を二枚ください。",
+        "zh": "请给我两个盘子。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-096",
+    "word": "教える",
+    "reading": "おしえる",
+    "meaning": "教；告诉",
+    "pos": "动词",
+    "level": "N5",
+    "romaji": "oshieru",
+    "english": "",
+    "examples": [
+      {
+        "jp": "日本語を教えてください。",
+        "zh": "请教我日语。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-097",
+    "word": "押す",
+    "reading": "おす",
+    "meaning": "按；推",
+    "pos": "动词",
+    "level": "N5",
+    "romaji": "osu",
+    "english": "",
+    "examples": [
+      {
+        "jp": "このボタンを押してください。",
+        "zh": "请按这个按钮。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-098",
+    "word": "遅い",
+    "reading": "おそい",
+    "meaning": "晚的；慢的",
+    "pos": "い形容词",
+    "level": "N5",
+    "romaji": "osoi",
+    "english": "",
+    "examples": [
+      {
+        "jp": "今日は帰りが遅いです。",
+        "zh": "今天回家晚。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-099",
+    "word": "お茶",
+    "reading": "おちゃ",
+    "meaning": "茶",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "ocha",
+    "english": "",
+    "examples": [
+      {
+        "jp": "食事の後でお茶を飲みます。",
+        "zh": "饭后喝茶。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-100",
+    "word": "お手洗い",
+    "reading": "おてあらい",
+    "meaning": "洗手间；厕所",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "otearai",
+    "english": "",
+    "examples": [
+      {
+        "jp": "お手洗いはどこですか。",
+        "zh": "洗手间在哪里？"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-101",
+    "word": "お父さん",
+    "reading": "おとうさん",
+    "meaning": "爸爸；父亲（称呼/他人的）",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "otousan",
+    "english": "",
+    "examples": [
+      {
+        "jp": "お父さんは会社へ行きました。",
+        "zh": "爸爸去公司了。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-102",
+    "word": "弟",
+    "reading": "おとうと",
+    "meaning": "弟弟（自己的）",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "otouto",
+    "english": "",
+    "examples": [
+      {
+        "jp": "弟はサッカーが好きです。",
+        "zh": "弟弟喜欢足球。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-103",
+    "word": "男",
+    "reading": "おとこ",
+    "meaning": "男人；男性",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "otoko",
+    "english": "",
+    "examples": [
+      {
+        "jp": "あの男の人は先生です。",
+        "zh": "那位男士是老师。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-104",
+    "word": "男の子",
+    "reading": "おとこのこ",
+    "meaning": "男孩",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "otokonoko",
+    "english": "",
+    "examples": [
+      {
+        "jp": "男の子が公園で走っています。",
+        "zh": "男孩正在公园里跑。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-105",
+    "word": "一昨日",
+    "reading": "おととい",
+    "meaning": "前天",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "ototoi",
+    "english": "",
+    "examples": [
+      {
+        "jp": "一昨日、友だちに会いました。",
+        "zh": "前天见了朋友。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-106",
+    "word": "大人",
+    "reading": "おとな",
+    "meaning": "大人；成年人",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "otona",
+    "english": "",
+    "examples": [
+      {
+        "jp": "この映画は大人も楽しめます。",
+        "zh": "这部电影大人也能看得开心。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-107",
+    "word": "お腹",
+    "reading": "おなか",
+    "meaning": "肚子",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "onaka",
+    "english": "",
+    "examples": [
+      {
+        "jp": "お腹がすきました。",
+        "zh": "肚子饿了。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-108",
+    "word": "同じ",
+    "reading": "おなじ",
+    "meaning": "相同的；一样的",
+    "pos": "な形容词",
+    "level": "N5",
+    "romaji": "onaji",
+    "english": "",
+    "examples": [
+      {
+        "jp": "私たちは同じ学校です。",
+        "zh": "我们是同一所学校。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-109",
+    "word": "お兄さん",
+    "reading": "おにいさん",
+    "meaning": "哥哥；兄长（称呼/他人的）",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "oniisan",
+    "english": "",
+    "examples": [
+      {
+        "jp": "お兄さんは何歳ですか。",
+        "zh": "你哥哥多大了？"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-110",
+    "word": "お姉さん",
+    "reading": "おねえさん",
+    "meaning": "姐姐；姊姊（称呼/他人的）",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "oneesan",
+    "english": "",
+    "examples": [
+      {
+        "jp": "お姉さんは元気ですか。",
+        "zh": "你姐姐身体好吗？"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-111",
+    "word": "おばあさん",
+    "reading": "おばあさん",
+    "meaning": "奶奶；祖母；老奶奶",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "obaasan",
+    "english": "",
+    "examples": [
+      {
+        "jp": "おばあさんは毎朝散歩します。",
+        "zh": "奶奶每天早上散步。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-112",
+    "word": "お風呂",
+    "reading": "おふろ",
+    "meaning": "浴室；洗澡",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "ofuro",
+    "english": "",
+    "examples": [
+      {
+        "jp": "夜、お風呂に入ります。",
+        "zh": "晚上洗澡。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-113",
+    "word": "お弁当",
+    "reading": "おべんとう",
+    "meaning": "盒饭；便当",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "obentou",
+    "english": "",
+    "examples": [
+      {
+        "jp": "昼ご飯にお弁当を食べます。",
+        "zh": "午饭吃便当。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-114",
+    "word": "覚える",
+    "reading": "おぼえる",
+    "meaning": "记住；记得",
+    "pos": "动词",
+    "level": "N5",
+    "romaji": "oboeru",
+    "english": "",
+    "examples": [
+      {
+        "jp": "新しい言葉を覚えます。",
+        "zh": "记住新单词。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-115",
+    "word": "おまわりさん",
+    "reading": "おまわりさん",
+    "meaning": "警察；巡警（口语）",
+    "pos": "名词",
+    "level": "N5",
+    "romaji": "omawarisan",
+    "english": "",
+    "examples": [
+      {
+        "jp": "道が分からないので、おまわりさんに聞きました。",
+        "zh": "因为不认识路，所以问了巡警。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-116",
+    "word": "重い",
+    "reading": "おもい",
+    "meaning": "重的",
+    "pos": "い形容词",
+    "level": "N5",
+    "romaji": "omoi",
+    "english": "",
+    "examples": [
+      {
+        "jp": "この荷物は重いです。",
+        "zh": "这个行李很重。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-117",
+    "word": "面白い",
+    "reading": "おもしろい",
+    "meaning": "有趣的；好笑的",
+    "pos": "い形容词",
+    "level": "N5",
+    "romaji": "omoshiroi",
+    "english": "",
+    "examples": [
+      {
+        "jp": "この本はとても面白いです。",
+        "zh": "这本书很有趣。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-118",
+    "word": "泳ぐ",
+    "reading": "およぐ",
+    "meaning": "游泳",
+    "pos": "动词",
+    "level": "N5",
+    "romaji": "oyogu",
+    "english": "",
+    "examples": [
+      {
+        "jp": "夏にプールで泳ぎます。",
+        "zh": "夏天在泳池游泳。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-119",
+    "word": "降りる",
+    "reading": "おりる",
+    "meaning": "下车；下来",
+    "pos": "动词",
+    "level": "N5",
+    "romaji": "oriru",
+    "english": "",
+    "examples": [
+      {
+        "jp": "次の駅で電車を降ります。",
+        "zh": "在下一站下电车。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  },
+  {
+    "id": "kira-n5-b1-120",
+    "word": "終わる",
+    "reading": "おわる",
+    "meaning": "结束",
+    "pos": "动词",
+    "level": "N5",
+    "romaji": "owaru",
+    "english": "",
+    "examples": [
+      {
+        "jp": "授業は三時に終わります。",
+        "zh": "课程三点结束。"
+      }
+    ],
+    "source": "人工整理初级词汇；等级参考 OpenJLPT / 社区 JLPT 词表，非官方清单",
+    "review_status": "例句已补充；等级和词义仍建议后续抽检",
+    "created": false,
+    "history": [],
+    "due": 0,
+    "stage": 0,
+    "learned": false,
+    "mastered": false,
+    "favorite": false
+  }
+]
